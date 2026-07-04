@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie & Book Library Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🎬 Media Library Manager</h1>
+        </header>
+
+        <div class="main-layout">
+            <aside class="sidebar">
+                <h2>Add New Item</h2>
+                <form id="library-form">
+                    <div class="form-group">
+                        <label for="item-title">Title:</label>
+                        <input type="text" id="item-title" placeholder="Enter title..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-type">Type:</label>
+                        <select id="item-type">
+                            <option value="Movie">Movie</option>
+                            <option value="Book">Book</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-genre">Genre:</label>
+                        <input type="text" id="item-genre" placeholder="e.g., Action, Sci-Fi, Sci-Fi..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-rating">Rating (1-5):</label>
+                        <input type="number" id="item-rating" min="1" max="5" step="0.1" placeholder="e.g., 4.5"
+                            required>
+                    </div>
+
+                    <button type="submit" id="submit-btn">Add to Library</button>
+                </form>
+            </aside>
+
+            <main class="content-area">
+                <section class="controls-section">
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="🔍 Search by title...">
+                    </div>
+
+                    <div class="filter-sort-boxes">
+                        <select id="filter-genre">
+                            <option value="all">All Items</option>
+                            <option value="Movie">Movies Only</option>
+                            <option value="Book">Books Only</option>
+                        </select>
+                        <select id="sort-by">
+                            <option value="none">Sort By</option>
+                            <option value="name-asc">Name (A-Z)</option>
+                            <option value="name-desc">Name (Z-A)</option>
+                            <option value="rating-desc">Highest Rating</option>
+                        </select>
+                    </div>
+                </section>
+
+                <section id="library-grid" class="library-grid">
+
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+
+</html>
